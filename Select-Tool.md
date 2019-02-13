@@ -4,11 +4,13 @@ Note that you can still select objects with other tools such as the Transform To
 
 ## Select Tool Options
 
-### Ray-cast and proximity selection modes
+### Raycast and proximity selection modes
 
-BlenderXR offers two different approaches to selecting objects or components: "ray-cast" and "proximity".
+BlenderXR offers two different approaches to selecting objects or components: "raycast" and "proximity".
 
-In **Ray-Cast Selection Mode**, objects are selected by casting an invisible ray from your eye over the tip of your controller and into space. The first object that intersects with the ray will be selected. This is similar to working with a mouse. When in Ray-Cast Selection Mode, you can use a selection rectangle by dragging without releasing the trigger button.
+In **Raycast Selection Mode**, objects are selected by casting an invisible ray from your eye over the tip of your controller and into space. The first object that intersects with the ray will be selected. This is similar to working with a mouse. When in Raycast Selection Mode, you can use a selection rectangle by dragging without releasing the trigger button.
+
+In **Proximity Selection Mode**, objects are selected by dragging with the controller trigger and drawing a 3D bounding box. Any objects lying within this 3D volume will be selected. Note that in Proximity Selection Mode, the only result of clicking with the trigger will be to clear the current selection (deselect all). 
 
 ### Show Mouse
 
