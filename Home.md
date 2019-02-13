@@ -120,3 +120,19 @@ You can activate the Tool Menu in the following way:
 
 [WindowsMR]: Push the thumb-stick forward on the either controller.
 
+Once the tool menu is open, you can select the tool by pushing the thumb-stick in the direction of the respective tool icon (Oculus Rift / Windows MR) or pressing the touch-pad in the direction of the respective tool icon (HTC Vive).
+
+
+## The Tool Options menu
+
+The Tool Options menu offers options and settings for the currently active tool.
+
+You can access the Tool Menu in the following way:
+
+[HTC Vive]: Press the lower part of the touch-pad on the **right** controller.
+
+[Oculus Rift]: Pull the thumb-stick backward on the **right** controller.
+
+[WindowsMR]: Pull the thumb-stick backward on the **right** controller.
+
+The items in the Tool Options menu depend on the currently active tool.
