@@ -4,4 +4,4 @@ You can choose the type of primitive to create from the [Tool Options Menu](http
 
 When the Add Primitive Tool is active, clicking with the trigger button will create a new object at the tip of your controller or - when you hold the Control button - at the position of the Blender 3D Cursor.
 
-You can also join and separate objects from the [Tool Options Menu](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-tool-options-menu).
+You can also join and separate objects from the Tool Options Menu.
