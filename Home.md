@@ -29,7 +29,7 @@ Compiled executables (binaries) are available at:
 
 Windows: https://drive.google.com/file/d/1f3mmj8i9UX4xrymygoM8T7QFoKQoqNQI
 
-Linux: https://drive.google.com/file/d/1k-E13qWhKxOGIczW1TwfXLLphf4jwXsU/
+Linux: https://drive.google.com/file/d/1k-E13qWhKxOGIczW1TwfXLLphf4jwXsU
 
 Extract the zip folder and download the BlenderXR library for your VR device and place it in the Blender folder (next to the blender.exe).
 
