@@ -7,6 +7,9 @@
 * [The "Shift" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-shift-button)
 * [The "Control" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-control-button)
 * [Undo and Redo](https://github.com/MARUI-PlugIn/BlenderXR/wiki#undo-and-redo)
+* [Delete and Duplicate](https://github.com/MARUI-PlugIn/BlenderXR/wiki#delete-and-duplicate)
+* [Edit Mode Switch](https://github.com/MARUI-PlugIn/BlenderXR/wiki#edit-mode-switch)
+* [Coordinate System Switch](https://github.com/MARUI-PlugIn/BlenderXR/wiki#coordinate-system-switch)
 
 ## What is BlenderXR?
 BlenderXR is a hardware abstraction layer (HAL) that allows developing VR/AR user interfaces for Blender by making it possible to use popular VR device APIs such as Oculus Rift and OpenVR (HTC Vive, WindowsMR).
@@ -225,3 +228,15 @@ To switch to "Edit Mode" (ie. to work with single vertices, edges, or polygons i
 [WindowsMR]: Press the lower part of the touch-pad on the **left** controller.
 
 
+## Coordinate System Switch
+
+Some of the tools, such as the Transform Tool and Extrude Tool, display some manipulator handles.
+These can be based on either the selected object (local) or the Blender Scene (global).
+
+The Coordinate System Switch allows to switch between the different coordinate systems:
+
+[HTC Vive]: Press the center of the touch-pad on the **right** controller.
+
+[Oculus Rift]: Press the thumb-stick on the **right** controller.
+
+[WindowsMR]: // Press the lower part of the touch-pad on the **right** controller.
