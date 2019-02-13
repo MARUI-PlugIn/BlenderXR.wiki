@@ -1,0 +1,88 @@
+# BlenderXR Documentation
+
+
+## What is BlenderXR?
+BlenderXR is a hardware abstraction layer (HAL) that allows developing VR/AR user interfaces for Blender by making it possible to use popular VR device APIs such as Oculus Rift and OpenVR (HTC Vive, WindowsMR).
+
+BlenderXR is intended as a temporary work-around while no open and universal standard for VR/AR/XR development exists. It is intended to be replaced by the OpenXR standard as soon as it becomes available to the public.
+
+### Can I use Blender in VR with BlenderXR?
+Blender itself does not have a VR user interface yet.
+
+So we are developing a user interface for Blender in a separate branch of Blender, which is included in this repository.
+
+So you need to download this version of Blender, which can be used in VR.
+
+**This is a temporary solution to provide early access until the BlenderVR user interface is accepted into the normal Blender version.** It is not intended as a separate branch (or clone) of Blender.
+
+Compiled executables (binaries) are available at:
+
+[Windows]: https://drive.google.com/open?id=1IZBOi5RUNITxq8mmnKTY1WDN230rYwjl
+
+[Linux]: https://drive.google.com/open?id=1AkCGy6W45vIBUNzKfDSu4gdy98GXA8hQ
+
+Extract the zip folder and download the BlenderXR library for your VR device and place it in the Blender folder (next to the blender.exe).
+
+[Windows & HTC Vive]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/SteamVR
+
+[Windows & WindowsMR*]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/SteamVR 
+
+[Windows & Oculus Rift]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/Oculus
+
+[Windows & Fove]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/Fove
+
+[Linux & HTC Vive]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Linux/SteamVR
+
+* For using WindowsMR headsets, you need Steam and the Steam App "Windows Mixed Reality for SteamVR" available in your Steam installation under "Library"->"Software".
+
+
+
+## How to use the Blender VR User Interface
+When you first start Blender, it show the normal Blender User Interface.
+
+You can use Blender normally in this window with your mouse or stylus pen.
+
+To use your VR device, open a new "VR Window" by selecting from the title menus: "Window" -> "New VR Window".
+
+This new window will then show the view through through the headset.
+
+
+### Troubleshooting
+##### My "Window" menu does not have a "New VR Window" entry.
+You are not using the correct Blender version. You must download the version of Blender provided by this project.
+
+You must use the Blender version provided at https://www.marui-plugin.com/blender-xr/#download
+
+##### When I click "New VR Window", a now window opens but immediately closes again
+
+Of this happens, Blender was unable to detect your VR device. Either, you have not copied the BlenderXR library into the Blender folder, or your VR device is not ready.
+
+1. Make sure you have the appropriate VR software installed for your device (eg: Steam for HTC Vive).
+2. Make sure you have to corresponding BlenderXR libraries downloaded into the same folder as Blender. Note that for HTC Vive, Windows MR and Fove require two files (openvr_api.dll or FoveClient.dll respectively).
+
+
+## Navigating in VR
+Squeeze the grip-buttons (the buttons on the side of the controller grip, under your middle finger) to "drag yourself" through the virtual Blender scene.
+
+Move the controllers closer together or further apart to zoom in and zoom out.
+
+### Joystick locomotion
+An alternative way of moving through your scene is to use your controller like a joystick.
+
+Press and hold the "joystick navigation" button on your left controller:
+
+[Oculus Rift] the "A" button on your left controller.
+
+[HTC Vive] the upper part of your touch-pad on your left controller.
+
+[Windows MR] the option button on your left controller.
+
+While holding the joystick navigation button, move the controller forward, backward, or sideways to move.
+
+Rotate the controller to rotate your viewpoint.
+
+### Teleportation
+
+In order to travel quickly to a different part of the scene, you can use the teleportation navigation widget on your right controller.
+
+
