@@ -1,8 +1,8 @@
 Blender XR provides the following modeling tools:
 
-**Select** - Select objects and/or components.
+[**Select** - Select objects and/or components.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Select-Tool)
 
-**Transform** - Move, rotate, and/or scale objects or components.
+[**Transform** - Move, rotate, and/or scale objects or components.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Transform-Tool)
 
 **Cursor** - Place the Blender 3D cursor.
 
