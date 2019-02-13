@@ -1,4 +1,4 @@
-The Extrude Tool allows to "draw out" polygons of your 3D object, creating new geometry.
+The Extrude Tool allows you to "draw out" polygons of your 3D object, creating new geometry.
 
 You may need to [switch into Edit mode](https://github.com/MARUI-PlugIn/BlenderXR/wiki#edit-mode-switch) to select and extrude single polygons.
 
