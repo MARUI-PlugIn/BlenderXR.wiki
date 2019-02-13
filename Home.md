@@ -76,9 +76,9 @@ The individual functions will be explained in more detail below.
 
 ![HTC Vive](https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_vive.jpg)
 
-![Oculus Rift(https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_rift.jpg)
+![Oculus Rift](https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_rift.jpg)
 
-![WindowsMR(https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_windowsmr.jpg)
+![WindowsMR](https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_windowsmr.jpg)
 
 ## Navigating in VR
 Squeeze the grip-buttons (the buttons on the side of the controller grip, under your middle finger) to "drag yourself" through the virtual Blender scene.
