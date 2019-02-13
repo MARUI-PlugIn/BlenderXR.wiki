@@ -23,13 +23,13 @@ So we are developing a user interface for Blender in a separate branch of Blende
 
 So you need to download this version of Blender, which can be used in VR.
 
-**This is a temporary solution to provide early access until the BlenderVR user interface is accepted into the normal Blender version.** It is not intended as a separate branch (or clone) of Blender.
+**This is a temporary solution to provide early access until the BlenderXR user interface is accepted into the normal Blender version.** It is not intended as a separate branch (or clone) of Blender.
 
 Compiled executables (binaries) are available at:
 
-[Windows]: https://drive.google.com/open?id=1IZBOi5RUNITxq8mmnKTY1WDN230rYwjl
+[Windows]: https://drive.google.com/file/d/1f3mmj8i9UX4xrymygoM8T7QFoKQoqNQI
 
-[Linux]: https://drive.google.com/open?id=1AkCGy6W45vIBUNzKfDSu4gdy98GXA8hQ
+[Linux]: https://drive.google.com/open?id=1k-E13qWhKxOGIczW1TwfXLLphf4jwXsU
 
 Extract the zip folder and download the BlenderXR library for your VR device and place it in the Blender folder (next to the blender.exe).
 
@@ -48,13 +48,13 @@ Extract the zip folder and download the BlenderXR library for your VR device and
 
 
 ## How to use the Blender VR User Interface
-When you first start Blender, it show the normal Blender User Interface.
+When you first start Blender, it will show the normal Blender user interface.
 
 You can use Blender normally in this window with your mouse or stylus pen.
 
 To use your VR device, open a new "VR Window" by selecting from the title menus: "Window" -> "New VR Window".
 
-This new window will then show the view through through the headset.
+This new window will then show the view through the headset.
 
 
 ### Troubleshooting
@@ -63,12 +63,12 @@ You are not using the correct Blender version. You must download the version of 
 
 You must use the Blender version provided at https://www.marui-plugin.com/blender-xr/#download
 
-##### When I click "New VR Window", a now window opens but immediately closes again
+##### When I click "New VR Window", a new window opens but immediately closes again.
 
-Of this happens, Blender was unable to detect your VR device. Either, you have not copied the BlenderXR library into the Blender folder, or your VR device is not ready.
+If this happens, Blender was unable to detect your VR device. Either, you have not copied the BlenderXR library into the Blender folder, or your VR device is not ready.
 
 1. Make sure you have the appropriate VR software installed for your device (eg: Steam for HTC Vive).
-2. Make sure you have to corresponding BlenderXR libraries downloaded into the same folder as Blender. Note that for HTC Vive, Windows MR and Fove require two files (openvr_api.dll or FoveClient.dll respectively).
+2. Make sure you have the corresponding BlenderXR libraries downloaded into the same folder as Blender. Note that HTC Vive and Windows MR, and Fove require two files (openvr_api.dll or FoveClient.dll respectively).
 
 ### User Interface layout
 The images below show which functions are mapped to which buttons of the controllers of each VR device.
@@ -123,7 +123,7 @@ A sphere will appear that will indicate your position after teleportation. Move 
 
 Most of Blender's functionality is accessible through circular menus that can be used with your controllers thumb-sticks (Oculus Rift & WindowsMR) or touch-pad (HTC Vive).
 
-To open these menus, you first need to active it. For example, the Tool Menu can be activated by pushing the thumb-stick forward (Oculus Rift & WindowsMR) or pressing the left side of your touch-pad on your right controller.
+To open these menus, you first need to activate it. For example, the Tool Menu can be activated by pushing the thumb-stick forward (Oculus Rift & WindowsMR) or pressing the left side of your touch-pad on your right controller.
 
 Once the menu is activated, it will be displayed around the thumb-stick or touch pad, and will provide several menu items arranged in a circle around the center. Push the thumb-stick or touch-pad into the direction of the item that you want to activate and then release the thumb-stick or touch-pad to activate it.
 
@@ -138,7 +138,7 @@ You can activate the Tool Menu in the following way:
 
 [Oculus Rift]: Push the thumb-stick forward on either controller.
 
-[HTC Vive]: Press the right side of the touch-pad on the **left** controller, or ress the left side of the touch-pad on the **right** controller.
+[HTC Vive]: Press the right side of the touch-pad on the **left** controller, or press the left side of the touch-pad on the **right** controller.
 
 [WindowsMR]: Push the thumb-stick forward on the either controller.
 
@@ -177,7 +177,7 @@ You can activate the Shift button in the following way:
 
 ## The "Control" Button
 
-The "Control" button on your controller has a similar function to the shift button on your keyboard.
+The "Control" button on your controller has a similar function to the control button on your keyboard.
 For example, when selecting objects, holding the Control button will allow you to remove objects from your selection, and when using the Transform tool, holding the Control button will activate snapping.
 
 You can activate the Control button in the following way:
