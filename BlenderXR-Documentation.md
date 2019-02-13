@@ -63,6 +63,10 @@ Squeeze the grip-buttons (the buttons on the side of the controller grip, under 
 
 Move the controllers closer together or further apart to zoom in and zoom out.
 
+While holding the grip buttons, you can activate or deactivate locks on your touch-pad or thumb-stick. For example, you can lock the "up" axis so that your scene will always remain upright or you can lock the scene elevation so that the floor of your scene will always remain at the same height.
+
+In the same menu, you can also set the scene scale so that distances in Blender scene units are equal to real-world distances.
+
 ### Joystick locomotion
 An alternative way of moving through your scene is to use your controller like a joystick.
 
@@ -82,7 +86,7 @@ Rotate the controller to rotate your viewpoint.
 
 In order to travel quickly to a different part of the scene, you can use the teleportation navigation widget on your right controller.
 
-To 
+To use teleportation, press and hold the "Teleportation" button on your right controller:
 
 [Oculus Rift] the "Y" or "B" button on your **right** controller.
 
@@ -90,6 +94,29 @@ To
 
 [Windows MR] the upper part of your touch-pad on your **right** controller.
 
+A sphere will appear that will indicate your position after teleportation. Move the controller forward to send the sphere to the distant place to where you want to teleport.
 
 
-Oculus STICKUP TYPE_SWITCHTOOL)
+## Using the Radial Menus
+
+Most of Blender's functionality is accessible through circular menus that can be used with your controllers thumb-sticks (Oculus Rift & WindowsMR) or touch-pad (HTC Vive).
+
+To open these menus, you first need to active it. For example, the Tool Menu can be activated by pushing the thumb-stick forward (Oculus Rift & WindowsMR) or pressing the left side of your touch-pad on your right controller.
+
+Once the menu is activated, it will be displayed around the thumb-stick or touch pad, and will provide several menu items arranged in a circle around the center. Push the thumb-stick or touch-pad into the direction of the item that you want to activate and then release the thumb-stick or touch-pad to activate it.
+
+
+## The Tool Menu
+
+The Tool Menu allows you to switch the currently selected tool.
+
+Note that you can have two different tools selected, one for each controller.
+
+You can activate the Tool Menu in the following way:
+
+[Oculus Rift]: Push the thumb-stick forward on either controller.
+
+[HTC Vive]: Press the right side of the touch-pad on the **left** controller, or ress the left side of the touch-pad on the **right** controller.
+
+[WindowsMR]: Push the thumb-stick forward on the either controller.
+
