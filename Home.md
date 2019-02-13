@@ -33,15 +33,15 @@ Linux: https://drive.google.com/open?id=1k-E13qWhKxOGIczW1TwfXLLphf4jwXsU
 
 Extract the zip folder and download the BlenderXR library for your VR device and place it in the Blender folder (next to the blender.exe).
 
-[Windows & HTC Vive]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/SteamVR
+Windows & HTC Vive: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/SteamVR
 
-[Windows & WindowsMR*]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/SteamVR 
+Windows & WindowsMR*: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/SteamVR 
 
-[Windows & Oculus Rift]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/Oculus
+Windows & Oculus Rift: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/Oculus
 
-[Windows & Fove]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/Fove
+Windows & Fove: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Windows/Fove
 
-[Linux & HTC Vive]: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Linux/SteamVR
+Linux & HTC Vive: https://github.com/MARUI-PlugIn/BlenderXR/tree/master/bin/Linux/SteamVR
 
 * For using WindowsMR headsets, you need Steam and the Steam App "Windows Mixed Reality for SteamVR" available in your Steam installation under "Library"->"Software".
 
