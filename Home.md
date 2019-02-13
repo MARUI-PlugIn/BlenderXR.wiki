@@ -1,12 +1,12 @@
-[What is BlenderXR?](https://github.com/MARUI-PlugIn/BlenderXR/wiki#what-is-blenderxr)
-[How to use the Blender VR User Interface](https://github.com/MARUI-PlugIn/BlenderXR/wiki#how-to-use-the-blender-vr-user-interface)
-[Navigating in VR](https://github.com/MARUI-PlugIn/BlenderXR/wiki#navigating-in-vr)
-[Using the Radial Menus](https://github.com/MARUI-PlugIn/BlenderXR/wiki#using-the-radial-menus)
-[The Tool Menu](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-tool-menu)
-[The Tool Options Menu](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-tool-options-menu)
-[The "Shift" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-shift-button)
-[The "Control" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-control-button)
-[Undo and Redo](https://github.com/MARUI-PlugIn/BlenderXR/wiki#undo-and-redo)
+* [What is BlenderXR?](https://github.com/MARUI-PlugIn/BlenderXR/wiki#what-is-blenderxr)
+* [How to use the Blender VR User Interface](https://github.com/MARUI-PlugIn/BlenderXR/wiki#how-to-use-the-blender-vr-user-interface)
+* [Navigating in VR](https://github.com/MARUI-PlugIn/BlenderXR/wiki#navigating-in-vr)
+* [Using the Radial Menus](https://github.com/MARUI-PlugIn/BlenderXR/wiki#using-the-radial-menus)
+* [The Tool Menu](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-tool-menu)
+* [The Tool Options Menu](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-tool-options-menu)
+* [The "Shift" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-shift-button)
+* [The "Control" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-control-button)
+* [Undo and Redo](https://github.com/MARUI-PlugIn/BlenderXR/wiki#undo-and-redo)
 
 ## What is BlenderXR?
 BlenderXR is a hardware abstraction layer (HAL) that allows developing VR/AR user interfaces for Blender by making it possible to use popular VR device APIs such as Oculus Rift and OpenVR (HTC Vive, WindowsMR).
