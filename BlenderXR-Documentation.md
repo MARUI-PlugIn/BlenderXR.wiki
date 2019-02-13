@@ -1,6 +1,3 @@
-# BlenderXR Documentation
-
-
 ## What is BlenderXR?
 BlenderXR is a hardware abstraction layer (HAL) that allows developing VR/AR user interfaces for Blender by making it possible to use popular VR device APIs such as Oculus Rift and OpenVR (HTC Vive, WindowsMR).
 
@@ -71,11 +68,11 @@ An alternative way of moving through your scene is to use your controller like a
 
 Press and hold the "joystick navigation" button on your left controller:
 
-[Oculus Rift] the "A" button on your left controller.
+[Oculus Rift] the "Y" or "B" button on your **left** controller.
 
-[HTC Vive] the upper part of your touch-pad on your left controller.
+[HTC Vive] the upper part of your touch-pad on your **left** controller.
 
-[Windows MR] the option button on your left controller.
+[Windows MR] the upper part of your touch-pad on your **left** controller.
 
 While holding the joystick navigation button, move the controller forward, backward, or sideways to move.
 
@@ -85,4 +82,14 @@ Rotate the controller to rotate your viewpoint.
 
 In order to travel quickly to a different part of the scene, you can use the teleportation navigation widget on your right controller.
 
+To 
 
+[Oculus Rift] the "Y" or "B" button on your **right** controller.
+
+[HTC Vive] the upper part of your touch-pad on your **right** controller.
+
+[Windows MR] the upper part of your touch-pad on your **right** controller.
+
+
+
+Oculus STICKUP TYPE_SWITCHTOOL)
