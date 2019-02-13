@@ -1,3 +1,16 @@
+* [What is BlenderXR?](https://github.com/MARUI-PlugIn/BlenderXR/wiki#what-is-blenderxr)
+* [How to use the Blender VR User Interface](https://github.com/MARUI-PlugIn/BlenderXR/wiki#how-to-use-the-blender-vr-user-interface)
+* [Navigating in VR](https://github.com/MARUI-PlugIn/BlenderXR/wiki#navigating-in-vr)
+* [Using the Radial Menus](https://github.com/MARUI-PlugIn/BlenderXR/wiki#using-the-radial-menus)
+* [The Tool Menu](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-tool-menu)
+* [The Tool Options Menu](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-tool-options-menu)
+* [The "Shift" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-shift-button)
+* [The "Control" Button](https://github.com/MARUI-PlugIn/BlenderXR/wiki#the-control-button)
+* [Undo and Redo](https://github.com/MARUI-PlugIn/BlenderXR/wiki#undo-and-redo)
+* [Delete and Duplicate](https://github.com/MARUI-PlugIn/BlenderXR/wiki#delete-and-duplicate)
+* [Edit Mode Switch](https://github.com/MARUI-PlugIn/BlenderXR/wiki#edit-mode-switch)
+* [Coordinate System Switch](https://github.com/MARUI-PlugIn/BlenderXR/wiki#coordinate-system-switch)
+
 ## What is BlenderXR?
 BlenderXR is a hardware abstraction layer (HAL) that allows developing VR/AR user interfaces for Blender by making it possible to use popular VR device APIs such as Oculus Rift and OpenVR (HTC Vive, WindowsMR).
 
@@ -120,3 +133,110 @@ You can activate the Tool Menu in the following way:
 
 [WindowsMR]: Push the thumb-stick forward on the either controller.
 
+Once the tool menu is open, you can select the tool by pushing the thumb-stick in the direction of the respective tool icon (Oculus Rift / Windows MR) or pressing the touch-pad in the direction of the respective tool icon (HTC Vive).
+
+See the [Tool wiki page](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Tools) for details on each tool.
+
+## The Tool Options menu
+
+The Tool Options menu offers options and settings for the currently active tool.
+
+You can access the Tool Menu in the following way:
+
+[HTC Vive]: Press the lower part of the touch-pad on the **right** controller.
+
+[Oculus Rift]: Pull the thumb-stick backward on the **right** controller.
+
+[WindowsMR]: Pull the thumb-stick backward on the **right** controller.
+
+The items in the Tool Options menu depend on the currently active tool. See the [Tool wiki page](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Tools) for details on each tool and its options.
+
+
+## The "Shift" Button
+
+The "Shift" button on your controller has a similar function to the shift button on your keyboard.
+For example, when selecting objects, holding the Shift button will allow you to select multiple objects, and when using the Transform tool, holding the Shift button will scale down the motion to allow precision editing.
+
+You can activate the Shift button in the following way:
+
+[HTC Vive]: Press the "Menu" button on the **left** controller.
+
+[Oculus Rift]: Press the "X" or "A" button on the **left** controller.
+
+[WindowsMR]: Press the left side of the touch-pad on the  **left** controller, or press the right side of the touch-pad on the **right** controller.
+
+
+## The "Control" Button
+
+The "Control" button on your controller has a similar function to the shift button on your keyboard.
+For example, when selecting objects, holding the Control button will allow you to remove objects from your selection, and when using the Transform tool, holding the Control button will activate snapping.
+
+You can activate the Control button in the following way:
+
+[HTC Vive]: Press the "Menu" button on the **right** controller.
+
+[Oculus Rift]: Press the "X" or "A" button on the **right** controller.
+
+[WindowsMR]: Press the right side of the touch-pad on the **left** controller, or press the left side of the touch-pad on the **right** controller.
+
+## Undo and Redo
+
+You can undo and redo operations in the following way:
+
+Undo:
+
+[HTC Vive]: Press the left side of the touch-pad on the **left** controller.
+
+[Oculus Rift]: Push the thumb-stick to the left on the **right** controller.
+
+[WindowsMR]: Push the thumb-stick to the left on the **right** controller.
+
+Redo:
+
+[HTC Vive]: Press the right side of the touch-pad on the **right** controller.
+
+[Oculus Rift]: Push the thumb-stick to the right on the **right** controller.
+
+[WindowsMR]: Push the thumb-stick to the right on the **right** controller.
+
+
+## Delete and Duplicate
+
+Your controllers feature two buttons to quickly delete and duplicate objects.
+
+To delete objects:
+
+[Oculus Rift]: Push the thumb-stick to the left on the **left** controller.
+
+[WindowsMR]:  Push the thumb-stick to the left on the **left** controller.
+
+To duplicate objects:
+
+[Oculus Rift]: Push the thumb-stick to the right on the **left** controller.
+
+[WindowsMR]:  Push the thumb-stick to the right on the **left** controller.
+
+
+## Edit Mode Switch
+
+To switch to "Edit Mode" (ie. to work with single vertices, edges, or polygons instead of whole objects), press the "Switch Component Mode" button.
+
+[HTC Vive]: Press the center of the touch-pad on the **left** controller.
+
+[Oculus Rift]: Press the thumb-stick on the **left** controller.
+
+[WindowsMR]: Press the lower part of the touch-pad on the **left** controller.
+
+
+## Coordinate System Switch
+
+Some of the tools, such as the Transform Tool and Extrude Tool, display some manipulator handles.
+These can be based on either the selected object (local) or the Blender Scene (global).
+
+The Coordinate System Switch allows to switch between the different coordinate systems:
+
+[HTC Vive]: Press the center of the touch-pad on the **right** controller.
+
+[Oculus Rift]: Press the thumb-stick on the **right** controller.
+
+[WindowsMR]: // Press the lower part of the touch-pad on the **right** controller.
