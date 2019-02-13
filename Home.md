@@ -195,3 +195,33 @@ Redo:
 [Oculus Rift]: Push the thumb-stick to the right on the **right** controller.
 
 [WindowsMR]: Push the thumb-stick to the right on the **right** controller.
+
+
+## Delete and Duplicate
+
+Your controllers feature two buttons to quickly delete and duplicate objects.
+
+To delete objects:
+
+[Oculus Rift]: Push the thumb-stick to the left on the **left** controller.
+
+[WindowsMR]:  Push the thumb-stick to the left on the **left** controller.
+
+To duplicate objects:
+
+[Oculus Rift]: Push the thumb-stick to the right on the **left** controller.
+
+[WindowsMR]:  Push the thumb-stick to the right on the **left** controller.
+
+
+## Edit Mode Switch
+
+To switch to "Edit Mode" (ie. to work with single vertices, edges, or polygons instead of whole objects), press the "Switch Component Mode" button.
+
+[HTC Vive]: Press the center of the touch-pad on the **left** controller.
+
+[Oculus Rift]: Press the thumb-stick on the **left** controller.
+
+[WindowsMR]: Press the lower part of the touch-pad on the **left** controller.
+
+
