@@ -12,7 +12,7 @@ Blender XR provides the following modeling tools:
 
 [**Measure** - Measure distances and angles.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Measure-Tool)
 
-[**Bevel** - Cut of the edges of polygons.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Bevel-Tool)
+[**Bevel** - Cut the edges of polygons.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Bevel-Tool)
 
 [**Extrude** - Draw new polygons out of polygons.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Extrude-Tool)
 
@@ -20,4 +20,4 @@ Blender XR provides the following modeling tools:
 
 [**Knife** - Cut polygons.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/Knife-Tool)
 
-[**LoopCut** - Insert new edge loops around an object.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/LoopCut-Tool)
+[**Loop Cut** - Insert new edge loops around an object.](https://github.com/MARUI-PlugIn/BlenderXR/wiki/LoopCut-Tool)
