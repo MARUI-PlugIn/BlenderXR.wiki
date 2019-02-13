@@ -70,6 +70,15 @@ Of this happens, Blender was unable to detect your VR device. Either, you have n
 1. Make sure you have the appropriate VR software installed for your device (eg: Steam for HTC Vive).
 2. Make sure you have to corresponding BlenderXR libraries downloaded into the same folder as Blender. Note that for HTC Vive, Windows MR and Fove require two files (openvr_api.dll or FoveClient.dll respectively).
 
+### User Interface layout
+The images below show which functions are mapped to which buttons of the controllers of each VR device.
+The individual functions will be explained in more detail below.
+
+![HTC Vive](https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_vive.jpg)
+
+![Oculus Rift(https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_rift.jpg)
+
+![WindowsMR(https://raw.githubusercontent.com/wiki/MARUI-PlugIn/BlenderXR/img/blenderxr_ui_windowsmr.jpg)
 
 ## Navigating in VR
 Squeeze the grip-buttons (the buttons on the side of the controller grip, under your middle finger) to "drag yourself" through the virtual Blender scene.
