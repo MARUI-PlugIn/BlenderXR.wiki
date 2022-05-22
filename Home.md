@@ -27,7 +27,7 @@ So you need to download this version of Blender, which can be used in VR.
 
 Compiled executables (binaries) are available at:
 
-Windows: https://drive.google.com/file/d/1f3mmj8i9UX4xrymygoM8T7QFoKQoqNQI
+Windows: https://drive.google.com/file/d/1iO-zqUxb9hV3-A7JG-XIFOLRnwiWzfkf/view?usp=sharing
 
 Linux: https://drive.google.com/file/d/1k-E13qWhKxOGIczW1TwfXLLphf4jwXsU
 
